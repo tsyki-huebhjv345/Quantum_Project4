@@ -1,5 +1,5 @@
-# Quantum_Project4
-My fourth quantum code
+# Project4
+My fourth code
 # Vertebrate Network Hub Grid
 
 A NetworkX and Matplotlib script that models a custom topological grid containing specialized master hubs and localized fallback nodes.
